@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lendo Sáficos | Novidades em breve</title>
+  <meta name="description" content="Em breve, uma plataforma para ficar por dentro de tudo que acontece no universo da literatura sáfica." />
+  <meta name="theme-color" content="#e8176b" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+
+<body>
+
+  <!-- =============================
+       NAVBAR
+  ============================== -->
+
+  <nav class="navbar" role="navigation" aria-label="Navegação principal">
+    <a href="/" class="navbar__logo" aria-label="Lendo Sáficos — página inicial">
+      <img src="images/logo.png" alt="Lendo Sáficos" class="navbar__logo-img" />
+    </a>
+
+    <div class="navbar__nav">
+      <a href="#inicio"      id="nav-inicio">Início</a>
+      <a href="#descobrir"   id="nav-descobrir">Descobrir</a>
+      <a href="#lancamentos" id="nav-lancamentos">Lançamentos</a>
+      <a href="#listas"      id="nav-listas">Listas</a>
+      <a href="#clube"       id="nav-clube">Clube das Colecionadoras</a>
+      <a href="#mapa"        id="nav-mapa">Mapa Sáfico</a>
+      <a href="#sobre"       id="nav-sobre">Sobre</a>
+    </div>
+  </nav>
+
+  <!-- =============================
+       HERO
+  ============================== -->
+
+  <section class="hero" id="inicio" aria-label="Apresentação">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Uma nova história começa aqui</p>
+
+      <h1 class="hero__title">
+        Novidades<br />
+        <em>em breve</em>
+      </h1>
+
+      <p class="hero__desc">
+        Em breve, uma plataforma para ficar por dentro de tudo que acontece
+        no universo da literatura sáfica e acompanhar as novidades
+        compartilhadas pelo Lendo Sáficos.
+      </p>
+    </div>
+
+    <div class="hero__visual">
+      <!-- Sparkles decorativas -->
+      <span class="sparkle" aria-hidden="true">✦</span>
+      <span class="sparkle" aria-hidden="true">✧</span>
+      <span class="sparkle" aria-hidden="true">✦</span>
+
+      <div class="hero__bg-blob"></div>
+
+      <!-- Imagem com efeito de molduras -->
+      <div class="hero__frame-wrap">
+        <div class="hero__frame hero__frame--3"></div>
+        <div class="hero__frame hero__frame--2"></div>
+        <div class="hero__frame hero__frame--1"></div>
+        <img
+          src="images/5.jpeg"
+          alt="Literatura sáfica"
+          class="hero__photo"
+          loading="eager"
+        />
+        <!-- Foto menor: 5.jpg focada no leque, canto inferior direito -->
+        <div class="hero__photo-small-wrap">
+          <div class="hero__frame hero__frame--s1"></div>
+          <div class="hero__frame hero__frame--s2"></div>
+          <img
+            src="images/5.jpg"
+            alt="Detalhe de leque"
+            class="hero__photo-small"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================
+       LANÇAMENTOS 2026
+  ============================== -->
+
+  <section class="lancamentos" id="lancamentos" aria-label="Lançamentos de 2026">
+    <div class="lancamentos__header">
+      <div class="lancamentos__number" aria-label="120">120</div>
+
+      <div class="lancamentos__info">
+        <p class="lancamentos__label">Livros sáficos lançados em 2026</p>
+        <h2 class="lancamentos__sub">Lançamentos<br>em 2026</h2>
+        <p class="lancamentos__desc">
+          Um guia completo com os lançamentos do ano: romances, fantasias, suspenses, poesia e muito mais.
+        </p>
+        <div class="lancamentos__cta-wrap">
+          <p class="lancamentos__tag">atualizada<br>sempre!</p>
+          <a href="#listas" class="btn-feature btn-feature--pink" id="btn-ver-lista">
+            <span class="icon">→</span>
+            Ver lista completa
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carrossel de livros -->
+    <div class="book-carousel" id="book-carousel" role="list" aria-label="Carrossel de livros">
+
+      <div class="book-card" role="listitem">
+        <div class="book-card__cover">
+          <img src="images/book_covers_carousel.png" alt="Livros sáficos lançados em 2026" style="object-position: 0% center;" />
+        </div>
+        <p class="book-card__title">Na Órbita do Amor</p>
+        <p class="book-card__author">Nada Oliveira</p>
+      </div>
+
+      <div class="book-card" role="listitem">
+        <div class="book-card__cover" style="background: #3b1a4a;">
+          <img src="images/books_hero.png" alt="O diabo veste cor-de-rosa" style="object-fit:cover;width:100%;height:100%;" />
+        </div>
+        <p class="book-card__title">O Diabo Veste Cor-de-Rosa</p>
+        <p class="book-card__author">Alessandra Bullafino</p>
+      </div>
+
+      <div class="book-card" role="listitem">
+        <div class="book-card__cover" style="background: #1a2b4a;">
+          <img src="images/reader_photo.png" alt="Sombras e Luzes de Nós" style="object-fit:cover;width:100%;height:100%;" />
+        </div>
+        <p class="book-card__title">Sombras e Luzes de Nós</p>
+        <p class="book-card__author">S. L. Diamond</p>
+      </div>
+
+      <div class="book-card" role="listitem">
+        <div class="book-card__cover" style="background: #2d4a1e;">
+          <img src="images/article_romance.png" alt="Alguém que te faz sorrir" style="object-fit:cover;width:100%;height:100%;" />
+        </div>
+        <p class="book-card__title">Alguém que te faz sorrir</p>
+        <p class="book-card__author">Bianca da Silva</p>
+      </div>
+
+      <div class="book-card" role="listitem">
+        <div class="book-card__cover" style="background: #4a1a1a;">
+          <img src="images/article_interview.png" alt="GAP — A Teoria Rosa" style="object-fit:cover;width:100%;height:100%;" />
+        </div>
+        <p class="book-card__title">GAP — A Teoria Rosa</p>
+        <p class="book-card__author">Changyussy</p>
+      </div>
+
+      <div class="book-card" role="listitem">
+        <div class="book-card__cover">
+          <img src="images/album_clube.png" alt="A Namorada do Meu Primo" style="object-fit:cover;width:100%;height:100%;" />
+        </div>
+        <p class="book-card__title">A Namorada do Meu Primo</p>
+        <p class="book-card__author">Ria Crisopo</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =============================
+       CLUBE + MAPA (Features)
+  ============================== -->
+
+  <div class="features" id="descobrir">
+
+    <!-- Clube das Colecionadoras -->
+    <article class="feature-card feature-card--pink" id="clube" aria-label="Clube das Colecionadoras">
+      <p class="feature-card__eyebrow">✦ Colecione histórias</p>
+      <h2 class="feature-card__title">Clube das<br />Colecionadoras</h2>
+      <p class="feature-card__desc">
+        Um álbum virtual para quem ama literatura sáfica. Responda quizzes,
+        colecione figurinhas, complete pôsteres e ganhe recompensas exclusivas!
+      </p>
+      <a href="#clube-entrar" class="btn-feature btn-feature--pink" id="btn-clube">
+        <span class="icon">→</span>
+        Entrar no Clube
+      </a>
+      <div class="feature-card__img">
+        <img src="images/album_clube.png" alt="Álbum de figurinhas do Clube das Colecionadoras" loading="lazy" />
+      </div>
+    </article>
+
+    <!-- Mapa Sáfico -->
+    <article class="feature-card feature-card--lilac" id="mapa" aria-label="Mapa Sáfico">
+      <p class="feature-card__eyebrow">Encontre histórias pelo caminho</p>
+      <h2 class="feature-card__title">Mapa Sáfico</h2>
+      <p class="feature-card__desc">
+        Seu roteiro afetivo na Bienal do Livro de São Paulo. Explore o mapa,
+        descubra editoras, autoras e eventos imperdíveis.
+      </p>
+      <a href="#mapa-abrir" class="btn-feature btn-feature--dark" id="btn-mapa">
+        <span class="icon">→</span>
+        Abrir Mapa Sáfico
+      </a>
+      <div class="feature-card__img">
+        <img src="images/mapa_safico.png" alt="Mapa Sáfico interativo da Bienal" loading="lazy" />
+      </div>
+    </article>
+
+  </div>
+
+  <!-- =============================
+       EDITORIAL — Para ler agora
+  ============================== -->
+
+  <section class="editorial" id="editorial" aria-label="Conteúdo editorial">
+    <div class="section-header">
+      <h2 class="section-title">
+        Para ler agora
+        <span class="accent">✦</span>
+      </h2>
+      <a href="#materias" class="section-link" id="link-todas-materias">
+        Ver todas as matérias →
+      </a>
+    </div>
+
+    <div class="editorial__grid">
+
+      <!-- Card destaque -->
+      <article class="article-card article-card--featured" aria-label="Artigo em destaque">
+        <div class="article-card__img">
+          <img src="images/article_interview.png" alt="Parisa Akbhari — entrevista" loading="lazy" />
+        </div>
+        <div class="article-card__body">
+          <span class="article-card__tag tag--destaque">Destaque</span>
+          <span class="article-card__tag tag--entrevista" style="margin-top:4px;">Entrevista</span>
+          <h3 class="article-card__title">
+            Parisa Akbhari: sobre poesia, amor e resistência sáfica
+          </h3>
+          <p class="article-card__excerpt">
+            Conversamos com a autora de <em>Só mais um poema épico de amor</em> sobre escrever e inspirar.
+          </p>
+          <a href="#materia-parisa" class="article-card__link" id="link-materia-parisa">Ler matéria →</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="article-card" aria-label="Lista de romances">
+        <div class="article-card__img" style="height: 160px;">
+          <img src="images/article_romance.png" alt="Casal lendo" loading="lazy" style="height:100%;object-fit:cover;" />
+        </div>
+        <div class="article-card__body">
+          <span class="article-card__tag tag--listas">Listas</span>
+          <h3 class="article-card__title">10 romances sáficos para aquecer o coração</h3>
+          <a href="#lista-romances" class="article-card__link" id="link-lista-romances">Ler agora →</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="article-card" aria-label="Trope enemies to lovers">
+        <div class="article-card__img" style="height: 160px;">
+          <img src="images/books_hero.png" alt="Livros" loading="lazy" style="height:100%;object-fit:cover;" />
+        </div>
+        <div class="article-card__body">
+          <span class="article-card__tag tag--trope">Trope</span>
+          <h3 class="article-card__title">Enemies to lovers: por que amamos essa tensão?</h3>
+          <a href="#trope-enemies" class="article-card__link" id="link-trope-enemies">Ler agora →</a>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="article-card" aria-label="Novidades sáficas de agosto">
+        <div class="article-card__img" style="height: 160px;">
+          <img src="images/book_covers_carousel.png" alt="Novidades" loading="lazy" style="height:100%;object-fit:cover;object-position:center;" />
+        </div>
+        <div class="article-card__body">
+          <span class="article-card__tag tag--novidades">Novidades</span>
+          <h3 class="article-card__title">Lançamentos sáficos de agosto que não podem ficar de fora</h3>
+          <a href="#novidades-agosto" class="article-card__link" id="link-novidades-agosto">Ler agora →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- =============================
+       NEWSLETTER
+  ============================== -->
+
+  <section class="newsletter" id="newsletter" aria-label="Newsletter">
+    <div class="newsletter__inner">
+      <div>
+        <h2 class="newsletter__title">
+          Entre para a nossa comunidade de leitoras
+        </h2>
+        <p class="newsletter__desc">
+          Receba novidades, lançamentos e conteúdos exclusivos sobre literatura sáfica.
+        </p>
+      </div>
+
+      <div>
+        <form class="newsletter__form" id="newsletter-form" onsubmit="return false;" aria-label="Formulário de newsletter">
+          <input
+            type="email"
+            id="newsletter-email"
+            class="newsletter__input"
+            placeholder="Seu melhor e-mail"
+            required
+            aria-label="E-mail"
+          />
+          <button type="submit" class="newsletter__submit" id="btn-newsletter">
+            Quero receber
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><path d="M12 8l4 4-4 4M8 12h8"/>
+            </svg>
+          </button>
+        </form>
+
+        <p class="newsletter__social-title">Siga o Lendo Sáficos</p>
+        <div class="newsletter__socials">
+
+          <a href="https://www.instagram.com/olendosaficos/" target="_blank" rel="noopener noreferrer" class="social-icon" id="social-instagram" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+
+          <a href="https://tiktok.com/@lendosaficos" target="_blank" rel="noopener noreferrer" class="social-icon" id="social-tiktok" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9.41a8.16 8.16 0 0 0 4.77 1.52V7.48a4.85 4.85 0 0 1-1-.79z"/>
+            </svg>
+          </a>
+
+          <a href="https://x.com/lendosaficos" target="_blank" rel="noopener noreferrer" class="social-icon" id="social-x" aria-label="X (Twitter)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.735-8.85L1.254 2.25H8.08l4.257 5.626L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+            </svg>
+          </a>
+
+          <a href="https://whatsapp.com/channel/0029VaJnX91HFxOyN4Z3S235" target="_blank" rel="noopener noreferrer" class="social-icon" id="social-whatsapp" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.012 22l4.946-1.412A9.934 9.934 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.952 7.952 0 0 1-4.054-1.108l-.291-.173-3.01.86.876-2.944-.19-.301A7.949 7.949 0 0 1 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================
+       FOOTER
+  ============================== -->
+
+  <footer class="footer" role="contentinfo">
+    <div class="footer__grid">
+
+      <div>
+        <a href="/" class="footer__logo" aria-label="Lendo Sáficos">lendo sáficos</a>
+        <p class="footer__tagline">
+          O maior portal brasileiro dedicado à literatura sáfica.
+          Histórias para ler, descobrir e viver.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__heading">Navegação</p>
+        <nav class="footer__links" aria-label="Links de navegação do rodapé">
+          <a href="#inicio"      id="footer-inicio">Início</a>
+          <a href="#descobrir"   id="footer-descobrir">Descobrir</a>
+          <a href="#lancamentos" id="footer-lancamentos">Lançamentos</a>
+          <a href="#listas"      id="footer-listas">Listas</a>
+        </nav>
+      </div>
+
+      <div>
+        <p class="footer__heading">Experiências</p>
+        <nav class="footer__links" aria-label="Links de experiências">
+          <a href="#clube" id="footer-clube">Clube das Colecionadoras</a>
+          <a href="#mapa"  id="footer-mapa">Mapa Sáfico</a>
+          <a href="#sobre" id="footer-sobre">Sobre o Lendo Sáficos</a>
+        </nav>
+      </div>
+
+      <div>
+        <p class="footer__heading">Ajuda</p>
+        <nav class="footer__links" aria-label="Links de ajuda">
+          <a href="#faq"          id="footer-faq">Perguntas frequentes</a>
+          <a href="#contato"      id="footer-contato">Contato</a>
+          <a href="#privacidade"  id="footer-privacidade">Política de Privacidade</a>
+          <a href="#termos"       id="footer-termos">Termos de Uso</a>
+        </nav>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Lendo Sáficos. Todos os direitos reservados.</p>
+      <p>Feito com 💜 para a comunidade sáfica brasileira</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
